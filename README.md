@@ -1,1 +1,1 @@
-# QA-Internship-Tasks-Faraz-Khalid-
+Week-1/README.md
